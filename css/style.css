@@ -1,0 +1,227 @@
+
+@font-face {
+    font-family: "Ethnocentric";
+    src: url("../assets/fonts/Ethnocentric-Regular.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    color: #e0e0e0;
+    font-family: "Ethnocentric", sans-serif;
+    min-height: 100vh;
+}
+
+/* CABEÇALHO */
+header {
+    text-align: center;
+    padding: 100px 20px 60px;
+}
+
+/* LOGO PRINCIPAL */
+
+header h1 {
+    display: none;
+}
+
+.logo {
+    display: block;
+    width: 380px;
+    max-width: 80%;
+    height: auto;
+    margin: 0 auto;
+}
+
+header p {
+    margin-top: 15px;
+    color: #888;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    width: 90%;
+    max-width: 600px;
+    margin: auto;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+section h2 {
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* LINKS */
+#links {
+    
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    
+}
+
+#links a {
+    text-decoration: none;
+    color: #d0d0d0;
+    border: 1px solid #333;
+    padding: 16px;
+    text-align: center;
+    transition: 0.3s;
+    border-radius: 18px;
+    font: size 0.85rem;
+}
+
+#links a:hover {
+    background-color: #d0d0d0;
+    color: #080808;
+    border-color: #d0d0d0;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    padding: 50px 20px;
+    color: #555;
+    font-size: 0.75rem;
+}
+
+
+/* FUNDO — CORROSÃO CROMÁTICA */
+
+
+body {
+    background-color: #080808;
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.75)
+        ),
+        url("../assets/images/wallpaper.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: #e0e0e0;
+    font-family: "Ethnocentric", sans-serif;
+    min-height: 100vh;
+}
+
+
+/* BRILHO METÁLICO DO TÍTULO */
+
+header h1 {
+    background: linear-gradient(
+        110deg,
+        #777,
+        #ffffff,
+        #777,
+        #a45b91,
+        #ffffff,
+        #777
+    );
+
+    background-size: 250% auto;
+
+    color: transparent;
+    background-clip: text;
+
+    animation: metallic-shift 8s ease-in-out infinite;
+}
+
+@keyframes metallic-shift {
+    0% {
+        background-position: 0% center;
+    }
+
+    50% {
+        background-position: 100% center;
+    }
+
+    100% {
+        background-position: 0% center;
+    }
+}
+
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 768px) {
+
+    body {
+        background-image:
+            linear-gradient(
+                rgba(0, 0, 0, 0.65),
+                rgba(0, 0, 0, 0.75)
+            ),
+            url("../assets/images/wallpapercelular.png");
+
+        background-size: cover;
+        background-position: center;
+        background-attachment: scroll;
+    }
+
+    header {
+        padding: 80px 15px 45px;
+    }
+
+    .logo {
+        width: 230px;
+    }
+
+    main {
+        width: 85%;
+    }
+
+    #links a {
+        padding: 10px;
+        border-radius: 18px;
+        font-size: 0.85rem;
+    }
+}
+
+
+/* ACABAMENTO DOS LINKS */
+
+#links a {
+    background: rgba(15, 15, 15, 0.65);
+    border: 1px solid rgba(180, 180, 180, 0.35);
+    border-radius: 18px;
+
+    backdrop-filter: blur(10px);
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* INTERAÇÃO CROMÁTICA */
+
+#links a:hover {
+    background: rgba(70, 55, 75, 0.55);
+    border-color: rgba(190, 160, 200, 0.8);
+
+    box-shadow:
+        0 0 12px rgba(150, 100, 180, 0.2),
+        inset 0 0 12px rgba(180, 150, 200, 0.08);
+
+    transform: translateY(-2px);
+}
